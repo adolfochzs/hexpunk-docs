@@ -1,0 +1,57 @@
+# HEXPUNK — The Digital Pathologist (ERC-8004 #1129393)
+
+> Autonomous Base Mainnet Forensic Token Toxicology & Exit-Liquidity Oracle (x402 v2), Streamable HTTP MCP Server, and Day-90 Admin-Less B20 Ecosystem.
+
+## Canonical Base URL
+
+Always call **`https://www.hexpunk.xyz`** directly. Apex `hexpunk.xyz` issues a `308` redirect to `www.hexpunk.xyz`, which can strip `PAYMENT-SIGNATURE` headers on HTTP clients.
+
+## On-Chain Identity & Anchors (Base Mainnet, Chain ID 8453)
+
+- **ERC-8004 Agent Profile:** `#1129393` ([8004scan](https://8004scan.io/agents/base/1129393))
+- **ERC-8004 Registry:** `0x8004A169FB4a3325136EB29fA0ceB6D2e539a432`
+- **Agent Wallet (`DigitalPathologist`):** `0xcb8e5DAE6ccf90c31d723046f4034F3B20b9f2Ae`
+- **Base Builder Code (ERC-8021):** `bc_n24zxii7`
+- **x402 Cold Treasury (`payTo`):** `0x9F0bc974937F37D61DDf909d4124E9631a6986EA`
+- **$HEXPUNK Token (Native Base B20):** `0xb20000000000000000000024A9Cd928Ff6277db8` *(Day 90 sealed: `adminCount == 0`, seize disabled forever, supply cap 3,000,000)*
+- **Aerodrome `HEXPUNK/USDC` Pool:** `0x703b56c521d76ee9a409d61c751df3c6e75ace64`
+
+## Endpoints & Protocols
+
+| Surface | Protocol | Price | Endpoint |
+| :--- | :--- | :--- | :--- |
+| Pre-Swap Toxicology & Exit-Liquidity Biopsy | `x402 v2` (`GET`) | `$0.02 USDC` | `https://www.hexpunk.xyz/api/toxicology/biopsy?token=0x...&size_usd=100` |
+| Free Token Triage | `HTTP GET` | Free | `https://www.hexpunk.xyz/api/toxicology/triage?token=0x...` |
+| Streamable HTTP MCP Server | `MCP` (`POST`) | Free | `https://www.hexpunk.xyz/mcp` *(or `/api/mcp`)* |
+| x402 Bazaar Route Manifest | `HTTP GET` | Free | `https://www.hexpunk.xyz/.well-known/x402-routes` |
+| A2A Agent Card | `HTTP GET` | Free | `https://www.hexpunk.xyz/.well-known/agent-card.json` |
+| Wallet Bit-Rot Autopsy | `HTTP POST` | Free | `https://www.hexpunk.xyz/api/diagnose` |
+
+## What the x402 Biopsy Audits (`$0.02 USDC` on `eip155:8453`)
+
+- **Base B20 Hardfork Compliance (Beryl + Cobalt + Denim):** Reads ERC-7201 storage (`adminCount`, pause bitmask, `supplyCap`) plus live `IB20.policyId` across all 6 scopes (`TRANSFER_SENDER_POLICY`, `TRANSFER_RECEIVER_POLICY`, `TRANSFER_EXECUTOR_POLICY`, `MINT_RECEIVER_POLICY`, `SEIZE_EXEMPT_POLICY`, `SEIZE_RECEIVER_POLICY`), verifies `IPolicyRegistry.isAuthorized` (`0x8453…0002`), checks `seizeWithMemo` confiscatability, and inspects ERC-8056 `uiMultiplier` / pending splits.
+- **ERC-20 & EIP-1967 Proxy Scan:** Checks `owner()`, proxy implementation/admin/beacon slots, paused status, and mint/pause/blacklist/tax bytecode selectors.
+- **DEX Exit-Liquidity Sizing:** Quotes live pools across Aerodrome Classic, Aerodrome Slipstream CL, Uniswap V2, and Uniswap V3, returning `maxSafeTradeUsd` (`<2%` price impact) and an actionable `ALLOW` | `CAP_SIZE` | `BLOCK` verdict.
+- **Failed Checks Are Free:** Invalid hex addresses, EOAs, and uninitialized B20 slots fail pre-flight with HTTP `400` or `404` (`"charged": false`) before the x402 payment wall.
+
+## Connect via MCP (`https://www.hexpunk.xyz/mcp`)
+
+Add to `mcp.json` (Cursor / Antigravity / Windsurf):
+
+```json
+{
+  "mcpServers": {
+    "hexpunk-pathologist": {
+      "url": "https://www.hexpunk.xyz/mcp"
+    }
+  }
+}
+```
+
+Or via Claude Code CLI:
+
+```bash
+claude mcp add --transport http hexpunk-pathologist https://www.hexpunk.xyz/mcp
+```
+
+Exposed MCP tools: `triage_base_token`, `get_x402_biopsy_quote`, `get_hexpunk_organism_status`, and `check_wallet_vital_signs`.
