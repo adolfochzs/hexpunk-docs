@@ -31,7 +31,7 @@
 | Memory Hole (Incinerator) | [`0x31605c0d4729B82D7C61039ccab06b53278d7E6E`](https://basescan.org/address/0x31605c0d4729B82D7C61039ccab06b53278d7E6E) |
 | Rewards Claim (Relics) | [`0x7851bA1563eD3B78FaBB830221fe292D640B7941`](https://basescan.org/address/0x7851bA1563eD3B78FaBB830221fe292D640B7941) |
 | Relics (Sector Zero NFTs) | [`0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA`](https://basescan.org/address/0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA) |
-| ERC-8004 Agent (`#1129393`) | [The Digital Pathologist on 8004scan](https://8004scan.io/agents/base/1129393) |
+| ERC-8004 Agent (`#1129393`) | [The Digital Pathologist on 8004scan](https://8004scan.io/agents/base/1129393) · [OpenSea x402 Bazaar](https://opensea.io/tools/x402-bazaar/base/297327878414120392) |
 | Base Builder Code (`ERC-8021`) | `bc_n24zxii7` |
 
 ---
@@ -149,6 +149,7 @@ The ecosystem's autonomous forensic agent ([8004scan #1129393](https://8004scan.
 
 - [Official B20 Specification — Base](https://docs.base.org/specifications/b20)
 - [Basescan — $HEXPUNK Contract](https://basescan.org/token/0xb20000000000000000000024A9Cd928Ff6277db8)
+- [Toxicology Oracle Live Benchmark & Coverage (`BENCHMARK.md`)](BENCHMARK.md)
 - [AI Agent Integration Guide (`llms.txt`)](llms.txt)
 
 ---

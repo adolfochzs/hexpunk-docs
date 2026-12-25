@@ -31,7 +31,7 @@
 | Memory Hole (Incinerador) | [`0x31605c0d4729B82D7C61039ccab06b53278d7E6E`](https://basescan.org/address/0x31605c0d4729B82D7C61039ccab06b53278d7E6E) |
 | Rewards Claim (Reliquias) | [`0x7851bA1563eD3B78FaBB830221fe292D640B7941`](https://basescan.org/address/0x7851bA1563eD3B78FaBB830221fe292D640B7941) |
 | Reliquias (NFTs Sector Zero) | [`0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA`](https://basescan.org/address/0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA) |
-| Agente ERC-8004 (`#1129393`) | [The Digital Pathologist en 8004scan](https://8004scan.io/agents/base/1129393) |
+| Agente ERC-8004 (`#1129393`) | [The Digital Pathologist en 8004scan](https://8004scan.io/agents/base/1129393) · [OpenSea x402 Bazaar](https://opensea.io/tools/x402-bazaar/base/297327878414120392) |
 | Base Builder Code (`ERC-8021`) | `bc_n24zxii7` |
 
 ---
@@ -149,6 +149,7 @@ El agente autónomo del ecosistema ([8004scan #1129393](https://8004scan.io/agen
 
 - [Documentación Oficial B20 — Base](https://docs.base.org/specifications/b20)
 - [Basescan — Contrato $HEXPUNK](https://basescan.org/token/0xb20000000000000000000024A9Cd928Ff6277db8)
+- [Benchmark de Precisión y Cobertura (`BENCHMARK.md`)](BENCHMARK.md)
 - [Guía para Agentes IA (`llms.txt`)](llms.txt)
 
 ---

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adolfochzs/hexpunk-base-toxicology",
+  "title": "Base Pre-Swap Token Safety & Exit-Liquidity Oracle",
+  "description": "Zero-LLM Base B20 & ERC-20 token triage, DEX exit-liquidity, and x402 biopsy oracle.",
+  "version": "2.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.hexpunk.xyz/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/adolfochzs/hexpunk-docs",
+    "source": "github"
+  }
+}
