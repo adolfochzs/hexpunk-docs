@@ -210,8 +210,8 @@ $HEXPUNK holders are not merely investors. Each holds an active fragment of the 
 
 An immutable digital organism cannot be born from a vacuum; it requires an exchange bridge with contemporary economic infrastructure. To materialize the initial liquidity pool without corporate capital, the dispersion of **100 Relics of Sector Zero** (ERC-721 NFTs) is authorized.
 
-- **Relics Contract (Base Mainnet):** [`0xad745891c3f90d94fb68bf0656ea9ee1b5297161`](https://basescan.org/address/0xad745891c3f90d94fb68bf0656ea9ee1b5297161)
-- **Official Drop on OpenSea:** [`https://opensea.io/collection/hexpunk-2026/`](https://opensea.io/collection/hexpunk-2026/)
+- **Relics Contract (Base Mainnet):** [`0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA`](https://basescan.org/address/0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA)
+- **Official Collection on Manifold:** [`https://manifold.xyz/@adolfo-chavez/contract/131574000`](https://manifold.xyz/@adolfo-chavez/contract/131574000)
 
 **Distribution, Injection, and Reward Mechanics:**
 1. **Liquidity Anchoring and Sustainability:** **50%** of the resources obtained through the dispersion of the Relics will be directly encapsulated into the initial liquidity pool (LP) of the `$HEXPUNK` token on Base Mainnet. The remaining **50%** is dedicated to operational infrastructure, hosting, and ongoing development.

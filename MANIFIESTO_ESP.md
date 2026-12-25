@@ -244,7 +244,7 @@ Su función consiste en preservar memoria, generar nuevas cicatrices y mantener 
 
 Un organismo digital inmutable no puede nacer del vacío; requiere un puente de intercambio con la infraestructura económica del presente. Para materializar la piscina de liquidez inicial del organismo sin depender de intermediarios o capital corporativo, se autoriza la dispersión de **100 Reliquias del Sector Cero** (NFTs bajo estándar ERC-721).
 
-* **Contrato de Reliquias (Base Mainnet):** [`0xad745891c3f90d94fb68bf0656ea9ee1b5297161`](https://basescan.org/address/0xad745891c3f90d94fb68bf0656ea9ee1b5297161)
+* **Contrato de Reliquias (Base Mainnet):** [`0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA`](https://basescan.org/address/0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA)
 
 **Mecánica de Distribución, Inyección y Recompensa:**
 

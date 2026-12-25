@@ -29,8 +29,8 @@
 | **Gráfica & Mercado** | [GeckoTerminal ($HEXPUNK)](https://www.geckoterminal.com/base/pools/0x703b56c521d76ee9a409d61c751df3c6e75ace64) |
 | **Swap Descentralizado** | [Aerodrome Finance](https://aerodrome.finance/swap?from=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913&to=0xb20000000000000000000024A9Cd928Ff6277db8) |
 | Memory Hole (Incinerador) | [`0x31605c0d4729B82D7C61039ccab06b53278d7E6E`](https://basescan.org/address/0x31605c0d4729B82D7C61039ccab06b53278d7E6E) |
-| Rewards Claim (Reliquias) | [`0x17d138064C32c97ED546b285E466c30370546e99`](https://basescan.org/address/0x17d138064C32c97ED546b285E466c30370546e99) |
-| Reliquias (NFTs Sector Zero) | [`0xad745891c3f90d94fb68bf0656ea9ee1b5297161`](https://basescan.org/address/0xad745891c3f90d94fb68bf0656ea9ee1b5297161) |
+| Rewards Claim (Reliquias) | [`0x7851bA1563eD3B78FaBB830221fe292D640B7941`](https://basescan.org/address/0x7851bA1563eD3B78FaBB830221fe292D640B7941) |
+| Reliquias (NFTs Sector Zero) | [`0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA`](https://basescan.org/address/0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA) |
 | Agente ERC-8004 (`#1129393`) | [The Digital Pathologist en 8004scan](https://8004scan.io/agents/base/1129393) |
 | Base Builder Code (`ERC-8021`) | `bc_n24zxii7` |
 
@@ -114,7 +114,7 @@ Para destruir fragmentos de memoria de forma irreversible y dejar un epitafio pe
 
 **Dirección del Memory Hole:** [`0x31605c0d4729B82D7C61039ccab06b53278d7E6E`](https://basescan.org/address/0x31605c0d4729B82D7C61039ccab06b53278d7E6E)  
 **Piscina de Liquidez (Aerodrome):** [`0x703b56c521d76ee9a409d61c751df3c6e75ace64`](https://basescan.org/address/0x703b56c521d76ee9a409d61c751df3c6e75ace64) · [GeckoTerminal](https://www.geckoterminal.com/base/pools/0x703b56c521d76ee9a409d61c751df3c6e75ace64)  
-**Colección de Reliquias (NFTs en OpenSea):** [`0xad745891c3f90d94fb68bf0656ea9ee1b5297161`](https://basescan.org/address/0xad745891c3f90d94fb68bf0656ea9ee1b5297161)
+**Colección de Reliquias (NFTs en Manifold):** [`0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA`](https://basescan.org/address/0x9e0e4484348413DA46Ba0E9a6ceEc1F304BFE5DA)
 
 ---
 
